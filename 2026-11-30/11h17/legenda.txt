@@ -1,0 +1,9 @@
+A volume slider that stretches like rubber. 🎚️
+Um slider de volume que estica como borracha. 🎚️
+
+While your finger is down, the bar follows it 1:1. Past the end, a rubber() curve adds resistance, and on release a SpringSimulation brings it back with the finger's speed.
+Enquanto o dedo arrasta, a barra acompanha 1:1. Passou do fim, a curva rubber() faz resistência e, ao soltar, uma SpringSimulation traz de volta com a velocidade do dedo.
+
+Would you use it in your player? / Você usaria no seu player? 👇
+
+#flutter #flutterdev #uidesign #mobiledev #devbrasil

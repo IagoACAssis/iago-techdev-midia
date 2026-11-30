@@ -1,0 +1,9 @@
+A tab bar with a liquid indicator. 💧
+Uma tab bar com indicador líquido. 💧
+
+Two springs, one per edge: the leading edge is fast and the trailing one lags, so the drop stretches and gets thinner. You can also drag along the bar, and the page slides in from the right side.
+Duas molas, uma por borda: a da frente é rápida e a de trás atrasa, então a gota estica e afina. Dá para arrastar o dedo pela barra, e a tela entra do lado certo.
+
+Liquid or classic? / Líquida ou clássica? 👇
+
+#flutter #flutterdev #uidesign #mobiledev #devbrasil

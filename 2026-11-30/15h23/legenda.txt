@@ -1,0 +1,9 @@
+A 3D wheel to pick the mood of your radio. 📻
+Uma roleta 3D para escolher o clima da rádio. 📻
+
+ListWheelScrollView with offAxisFraction curves the list, the finger drives it 1:1, a flick keeps spinning and snaps to the nearest station. The background color follows the wheel's continuous position with Color.lerp.
+O ListWheelScrollView com offAxisFraction curva a lista, o dedo move 1:1, um peteleco continua girando e encaixa na estação mais próxima. A cor do fundo segue a posição contínua da roleta com Color.lerp.
+
+Which station would you leave on? / Em qual estação você deixaria? 👇
+
+#flutter #flutterdev #uidesign #mobiledev #devbrasil
